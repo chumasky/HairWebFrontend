@@ -4,7 +4,7 @@ export default function BookingsAdmin() {
   const [bookings, setBookings] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:5207/api/bookings")
+    fetch("https://hairwebsite-r0nn.onrender.com/api/bookings")
       .then(res => res.json())
       .then(data => setBookings(data))
       .catch(err => console.error("Error loading bookings:", err));
@@ -13,7 +13,7 @@ export default function BookingsAdmin() {
   function handleDelete(id) {
     if (!window.confirm("Are you sure you want to delete this booking?")) return;
 
-    fetch(`http://localhost:5207/api/bookings/${id}`, {
+    fetch(`https://hairwebsite-r0nn.onrender.com/api/bookings/${id}`, {
       method: "DELETE"
     })
       .then(res => {

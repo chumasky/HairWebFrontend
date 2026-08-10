@@ -15,7 +15,7 @@ export default function AddService() {
   function handleSubmit(e) {
     e.preventDefault();
 
-    fetch("http://localhost:5207/api/services", {
+    fetch("https://hairwebsite-r0nn.onrender.com/api/services", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({

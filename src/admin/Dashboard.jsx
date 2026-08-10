@@ -7,13 +7,13 @@ export default function Dashboard() {
 
   useEffect(() => {
     // Fetch bookings count
-    fetch("http://localhost:5207/api/bookings")
+    fetch("https://hairwebsite-r0nn.onrender.com/api/bookings")
       .then(res => res.json())
       .then(data => setBookingCount(data.length))
       .catch(err => console.error("Error fetching bookings:", err));
 
     // Fetch services count
-    fetch("http://localhost:5207/api/services")
+    fetch("https://hairwebsite-r0nn.onrender.com/api/services")
       .then(res => res.json())
       .then(data => setServiceCount(data.length))
       .catch(err => console.error("Error fetching services:", err));

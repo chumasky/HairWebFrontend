@@ -13,7 +13,7 @@ export default function ServiceEdit() {
 
   // Load service details
   useEffect(() => {
-    fetch(`https://localhost:7223/api/services/${id}`)
+    fetch(`https://hairwebsite-r0nn.onrender.com/api/services/${id}`)
       .then(res => res.json())
       .then(data => setForm(data))
       .catch(err => console.error("Error loading service:", err));
@@ -28,7 +28,7 @@ export default function ServiceEdit() {
   function handleSubmit(e) {
     e.preventDefault();
 
-    fetch(`https://localhost:7223/api/services/${id}`, {
+    fetch(`https://hairwebsite-r0nn.onrender.com/api/services/${id}`, {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({

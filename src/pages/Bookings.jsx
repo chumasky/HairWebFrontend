@@ -4,7 +4,7 @@ export default function Bookings() {
   const [bookings, setBookings] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/bookings")
+    fetch("https://hairwebsite-r0nn.onrender.com/api/bookings")
       .then(res => res.json())
       .then(data => setBookings(data))
       .catch(err => console.error("Error loading bookings:", err));

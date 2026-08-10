@@ -5,7 +5,7 @@ export default function HomeServices() {
   const [services, setServices] = useState([]);
 
   useEffect(() => {
-    fetch("https://localhost:7223/api/services")
+    fetch("https://hairwebsite-r0nn.onrender.com/api/services")
       .then(res => res.json())
       .then(data => setServices(data))
       .catch(err => console.error("Error loading services:", err));

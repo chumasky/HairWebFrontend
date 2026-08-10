@@ -14,7 +14,7 @@ export default function CreateBooking() {
   });
 
   useEffect(() => {
-    fetch("http://localhost:5207/api/services")
+    fetch("https://hairwebsite-r0nn.onrender.com/api/services")
       .then(res => res.json())
       .then(data => setServices(data))
       .catch(err => console.error("Error loading services:", err));
@@ -34,7 +34,7 @@ export default function CreateBooking() {
       date: form.date ? new Date(form.date).toISOString() : null,
     };
 
-    fetch("http://localhost:5207/api/bookings", {
+    fetch("https://hairwebsite-r0nn.onrender.com/api/bookings", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(bookingData),
