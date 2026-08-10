@@ -6,16 +6,26 @@ export default function Dashboard() {
   const [serviceCount, setServiceCount] = useState(0);
 
   useEffect(() => {
-    // Fetch bookings count
+    // Fetch bookings count safely
     fetch("https://hairwebsite-r0nn.onrender.com/api/bookings")
-      .then(res => res.json())
-      .then(data => setBookingCount(data.length))
+      .then(res => {
+        if (!res.ok) throw new Error("Failed to fetch bookings");
+        return res.json();
+      })
+      .then(data => {
+        if (Array.isArray(data)) setBookingCount(data.length);
+      })
       .catch(err => console.error("Error fetching bookings:", err));
 
-    // Fetch services count
+    // Fetch services count safely
     fetch("https://hairwebsite-r0nn.onrender.com/api/services")
-      .then(res => res.json())
-      .then(data => setServiceCount(data.length))
+      .then(res => {
+        if (!res.ok) throw new Error("Failed to fetch services");
+        return res.json();
+      })
+      .then(data => {
+        if (Array.isArray(data)) setServiceCount(data.length);
+      })
       .catch(err => console.error("Error fetching services:", err));
   }, []);
 
