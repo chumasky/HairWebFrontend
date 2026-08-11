@@ -89,7 +89,7 @@ export default function AddService() {
             onChange={handleChange}
             required
             min={0}
-            max={1000}
+            max={5000}
             className="w-full border border-pink-300 rounded px-4 py-2 focus:ring-2 focus:ring-pink-400"
           />
         </div>
