@@ -10,7 +10,7 @@ export default function Navbar() {
           <nav className="space-x-6 text-lg">
           <Link className="hover:text-pink-600" to="/">Home</Link>
           <Link className="hover:text-pink-600" to="/services">Services</Link>
-          <Link className="hover:text-pink-600" to="/create-booking">Book Now</Link>
+          <Link className="hover:text-pink-600" to="/create-booking">Book</Link>
         </nav>
       </div>
     </header>
